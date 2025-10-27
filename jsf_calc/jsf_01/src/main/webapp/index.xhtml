@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+<h:head>
+    <title>Kalkulator JSF</title>
+</h:head>
+<h:body>
+    <h:form>
+        <h2>Prosty kalkulator</h2>
+
+        <h:panelGrid columns="2" cellpadding="5">
+            <h:outputLabel value="Liczba X:" />
+            <h:inputText value="#{calc.x}" />
+
+            <h:outputLabel value="Liczba Y:" />
+            <h:inputText value="#{calc.y}" />
+
+            <h:outputLabel value="Operacja:" />
+            <h:selectOneMenu value="#{calc.operation}">
+                <f:selectItem itemValue="plus" itemLabel="Dodawanie" />
+                <f:selectItem itemValue="minus" itemLabel="Odejmowanie" />
+                <f:selectItem itemValue="times" itemLabel="Mnożenie" />
+                <f:selectItem itemValue="div" itemLabel="Dzielenie" />
+            </h:selectOneMenu>
+        </h:panelGrid>
+
+        <br />
+        <h:commandButton value="Oblicz" action="#{calc.calc}" />
+        <h:messages globalOnly="true" style="color:red;" />
+    </h:form>
+</h:body>
+</html>
