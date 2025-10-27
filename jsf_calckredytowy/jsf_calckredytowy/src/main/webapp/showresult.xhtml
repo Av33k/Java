@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html">
+<h:head>
+
+        <title>Wynik kalkulatora kredytowego</title>
+</h:head>
+<h:body>
+    <h2>Wynik obliczeń</h2>
+    <h:outputText value="Miesięczna rata: #{calckredyt.rata} zł" style="font-weight:bold; font-size:18px;" />
+    <br/><br/>
+    <h:link outcome="index" value="Powrót do kalkulatora" />
+</h:body>
+</html>
