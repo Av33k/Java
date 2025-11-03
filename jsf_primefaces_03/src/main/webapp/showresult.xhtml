@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:p="http://primefaces.org/ui"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets">
+
+<ui:composition template="/templates/main-template.xhtml">
+
+<ui:define name="content">
+    <p:panel header="#{msg['form.result']}">
+        <h:panelGrid columns="2" cellpadding="5">
+            <h:outputText value="#{msg['form.amount']}" />
+            <h:outputText value="#{calckredytBB.kwota}" />
+
+            <h:outputText value="#{msg['form.years']}" />
+            <h:outputText value="#{calckredytBB.lata}" />
+
+            <h:outputText value="#{msg['form.rate']}" />
+            <h:outputText value="#{calckredytBB.oprocentowanie} %" />
+
+            <h:outputText value="#{msg['form.result']}" />
+            <h:outputText value="#{calckredytBB.wynik}" />
+        </h:panelGrid>
+
+        <br/>
+        <p:button value="#{msg['form.back']}" outcome="index" />
+    </p:panel>
+</ui:define>
+
+</ui:composition>
+</html>
